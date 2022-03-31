@@ -139,26 +139,33 @@ _La variación en el estado del jumper definirà el estado de la placa,  en la s
 
 ## Configuración IDE Arduino para utilizar  ESP8266
 
-_Antes de programar debemos veríficar  que el entorno de desarrollo esté configurado de manera acorde al proyecto. En este caso trabajaremos con la placa NodeMCU y con librerías que debemos instalar, a continuación te explico como hacerlo._
+Antes de programar debemos veríficar  que el entorno de desarrollo esté configurado de manera acorde al proyecto. En este caso trabajaremos con la placa NodeMCU y con librerías que debemos instalar, a continuación te explico como hacerlo.
 
 ### Instalamos la placa que utilizaremos
 
-_En este caso el ide de arduino no incluye la placa que utilizaremos así que primero debemos realizar la instalación de ella._
+En este caso el ide de arduino no incluye la placa que utilizaremos así que primero debemos realizar la instalación de ella.
 
-_Primero nos dirigimos a las preferencias de arduino (archivo>preferencias) y se nos abrirá una ventana como la que vé a continuación. aquí debemos pegar el siguiente link en la sección "Additional Boards manager URLs" :_
+Primero nos dirigimos a las preferencias de arduino (archivo>preferencias) y se nos abrirá una ventana como la que vé a continuación. aquí debemos pegar el siguiente link en la sección "Additional Boards manager URLs" :
 
 
-_Le damos a "OK" y ahora podemos seleccionar la placa que utilizaremos en el proyecto_
+Le damos a "OK" y ahora podemos seleccionar la placa que utilizaremos en el proyecto
 
 
 ## Configuración IDE Arduino para utilizar Arduino Mega 2560
 
-_En este caso trabajaremos con la placa arduino mega 2560, debemos conectar la placa arduino mediante usb._
+En este caso trabajaremos con la placa arduino mega 2560, debemos conectar la placa arduino mediante usb.
 
 ### Seleccionamos la placa que utilizaremos
 
-_En este caso utilizaremos la placa arduino mega_
+En este caso utilizaremos la placa arduino mega
 
-_Ademas debemos seleccionar el puerto en el que trabajará la placa, para esto debemos conectar el arduino uno mediante usb y seleccionarlo de la siguiente manera:_
+Ademas debemos seleccionar el puerto en el que trabajará la placa, para esto debemos conectar el arduino uno mediante usb y seleccionarlo de la siguiente manera:
 
+## Agregar librería Memory Free
 
+Descargar la librería Memory free
+
+Copiamos la carpeta memoy free y debemos pegarla en la siguiente ruta Documents\Arduino\libraries.
+Luego corroboramos de la siguiente manera si quedó instalado.
+
+Ahora que terminamos la configuración del entorno arduino podemos desarrollar el proyecto.
