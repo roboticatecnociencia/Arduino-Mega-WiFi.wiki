@@ -2,7 +2,7 @@
 
 ![](images/arduino-small.jpg)
 
-### Funcionamiento 🚀
+## Funcionamiento 🚀
 
 Placa madre que incorpora un Arduino Mega 2560 + módulo WIFI ESP8266. Incluye un switch de conexión que permite la utilización de los modulos de la placa de forma conjunta o independiente. La incorporación de 62 Entradas/salidas digitales nos permite realizar proyectos que incorporen mayor cantidad de sensores.
 
@@ -32,7 +32,7 @@ _Para introducirnos en el uso de esta placa realizaremos tres proyectos, uno par
 
 
 
-### Composición de la placa 🤖
+## Composición de la placa 🤖
 
 _Como mencionamos anteriormente la placa se compone de dos modulos que pueden ser utilizados mediante la activaciòn de los jumper ubicados en la placa tal como se muestra en la imagen._
 
