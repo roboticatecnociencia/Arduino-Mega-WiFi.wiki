@@ -39,3 +39,92 @@ _Como mencionamos anteriormente la placa se compone de dos modulos que pueden se
 
 
 _La variación en el estado del jumper definirà el estado de la placa,  en la siguiente tabla se especifica la configuracion  para cada uso:_
+
+
+<table role="table">
+<thead>
+<tr>
+<th align="left"></th>
+<th align="center">1</th>
+<th align="center">2</th>
+<th align="center">3</th>
+<th align="center">4</th>
+<th align="center">5</th>
+<th align="center">6</th>
+<th align="center">7</th>
+<th align="center">8</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><strong>ATmega2560&lt;-&gt;ESP8266</strong></td>
+<td align="center">ON</td>
+<td align="center">ON</td>
+<td align="center">OFF</td>
+<td align="center">OFF</td>
+<td align="center">OFF</td>
+<td align="center">OFF</td>
+<td align="center">OFF</td>
+<td align="center">NoUSE</td>
+</tr>
+<tr>
+<td align="left"><strong>USB &lt;-&gt;ATmega2560</strong></td>
+<td align="center">OFF</td>
+<td align="center">OFF</td>
+<td align="center">ON</td>
+<td align="center">ON</td>
+<td align="center">OFF</td>
+<td align="center">OFF</td>
+<td align="center">OFF</td>
+<td align="center">NoUSE</td>
+</tr>
+<tr>
+<td align="left">
+<strong>USB&lt;-&gt;ESP8266</strong> <em>(upload sketch)</em>
+</td>
+<td align="center">OFF</td>
+<td align="center">OFF</td>
+<td align="center">OFF</td>
+<td align="center">OFF</td>
+<td align="center">ON</td>
+<td align="center">ON</td>
+<td align="center">ON</td>
+<td align="center">NoUSE</td>
+</tr>
+<tr>
+<td align="left">
+<strong>USB&lt;-&gt;ESP8266</strong> <em>(communication)</em>
+</td>
+<td align="center">OFF</td>
+<td align="center">OFF</td>
+<td align="center">OFF</td>
+<td align="center">OFF</td>
+<td align="center">ON</td>
+<td align="center">ON</td>
+<td align="center">OFF</td>
+<td align="center">NoUSE</td>
+</tr>
+<tr>
+<td align="left"><strong>USB &lt;-&gt;ATmega2560&lt;-&gt;ESP8266</strong></td>
+<td align="center">ON</td>
+<td align="center">ON</td>
+<td align="center">ON</td>
+<td align="center">ON</td>
+<td align="center">OFF</td>
+<td align="center">OFF</td>
+<td align="center">OFF</td>
+<td align="center">NoUSE</td>
+</tr>
+<tr>
+<td align="left"><strong>All independent</strong></td>
+<td align="center">OFF</td>
+<td align="center">OFF</td>
+<td align="center">OFF</td>
+<td align="center">OFF</td>
+<td align="center">OFF</td>
+<td align="center">OFF</td>
+<td align="center">OFF</td>
+<td align="center">NoUSE</td>
+</tr>
+</tbody>
+</table>
