@@ -53,6 +53,7 @@ _La variación en el estado del jumper definirà el estado de la placa,  en la s
 <th align="center">6</th>
 <th align="center">7</th>
 <th align="center">8</th>
+<th align="center">TXD0/TXD3</th>
 </tr>
 </thead>
 <tbody>
@@ -65,7 +66,8 @@ _La variación en el estado del jumper definirà el estado de la placa,  en la s
 <td align="center">OFF</td>
 <td align="center">OFF</td>
 <td align="center">OFF</td>
-<td align="center">NoUSE</td>
+<td align="center">OFF</td>
+<td align="center">TXD0</td>
 </tr>
 <tr>
 <td align="left"><strong>USB &lt;-&gt;ATmega2560</strong></td>
@@ -76,7 +78,8 @@ _La variación en el estado del jumper definirà el estado de la placa,  en la s
 <td align="center">OFF</td>
 <td align="center">OFF</td>
 <td align="center">OFF</td>
-<td align="center">NoUSE</td>
+<td align="center">OFF</td>
+<td align="center">TXD0</td>
 </tr>
 <tr>
 <td align="left">
@@ -89,7 +92,8 @@ _La variación en el estado del jumper definirà el estado de la placa,  en la s
 <td align="center">ON</td>
 <td align="center">ON</td>
 <td align="center">ON</td>
-<td align="center">NoUSE</td>
+<td align="center">OFF</td>
+<td align="center">TXD0</td>
 </tr>
 <tr>
 <td align="left">
@@ -102,7 +106,8 @@ _La variación en el estado del jumper definirà el estado de la placa,  en la s
 <td align="center">ON</td>
 <td align="center">ON</td>
 <td align="center">OFF</td>
-<td align="center">NoUSE</td>
+<td align="center">OFF</td>
+<td align="center">TXD0</td>
 </tr>
 <tr>
 <td align="left"><strong>USB &lt;-&gt;ATmega2560&lt;-&gt;ESP8266</strong></td>
@@ -113,10 +118,11 @@ _La variación en el estado del jumper definirà el estado de la placa,  en la s
 <td align="center">OFF</td>
 <td align="center">OFF</td>
 <td align="center">OFF</td>
-<td align="center">NoUSE</td>
+<td align="center">OFF</td>
+<td align="center">TXD0</td>
 </tr>
 <tr>
-<td align="left"><strong>All independent</strong></td>
+<td align="left"><strong>Modulos independientes</strong></td>
 <td align="center">OFF</td>
 <td align="center">OFF</td>
 <td align="center">OFF</td>
@@ -124,7 +130,35 @@ _La variación en el estado del jumper definirà el estado de la placa,  en la s
 <td align="center">OFF</td>
 <td align="center">OFF</td>
 <td align="center">OFF</td>
-<td align="center">NoUSE</td>
+<td align="center">OFF</td>
+<td align="center">TXD3</td>
 </tr>
 </tbody>
 </table>
+
+
+## Configuración IDE Arduino para utilizar  ESP8266
+
+_Antes de programar debemos veríficar  que el entorno de desarrollo esté configurado de manera acorde al proyecto. En este caso trabajaremos con la placa NodeMCU y con librerías que debemos instalar, a continuación te explico como hacerlo._
+
+### Instalamos la placa que utilizaremos
+
+_En este caso el ide de arduino no incluye la placa que utilizaremos así que primero debemos realizar la instalación de ella._
+
+_Primero nos dirigimos a las preferencias de arduino (archivo>preferencias) y se nos abrirá una ventana como la que vé a continuación. aquí debemos pegar el siguiente link en la sección "Additional Boards manager URLs" :_
+
+
+_Le damos a "OK" y ahora podemos seleccionar la placa que utilizaremos en el proyecto_
+
+
+## Configuración IDE Arduino para utilizar Arduino Mega 2560
+
+_En este caso trabajaremos con la placa arduino mega 2560, debemos conectar la placa arduino mediante usb._
+
+### Seleccionamos la placa que utilizaremos
+
+_En este caso utilizaremos la placa arduino mega_
+
+_Ademas debemos seleccionar el puerto en el que trabajará la placa, para esto debemos conectar el arduino uno mediante usb y seleccionarlo de la siguiente manera:_
+
+
